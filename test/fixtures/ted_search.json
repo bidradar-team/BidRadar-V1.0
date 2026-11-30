@@ -1,0 +1,181 @@
+{
+ "notices": [
+  {
+   "title-proc": {
+    "spa": "MANTENIMIENTO DEL SOFTWARE PARA EL SOPORTE REMOTO A PUESTOS"
+   },
+   "deadline-receipt-tender-date-lot": [
+    "2026-11-06+01:00"
+   ],
+   "notice-type": "cn-standard",
+   "publication-number": "711841-2026",
+   "estimated-value-lot": [
+    "347490"
+   ],
+   "estimated-value-cur-lot": [
+    "EUR"
+   ],
+   "buyer-country": [
+    "ESP"
+   ],
+   "place-of-performance-country-lot": [
+    "ESP"
+   ],
+   "description-lot": {
+    "spa": [
+     "MANTENIMIENTO DEL SOFTWARE PARA EL SOPORTE REMOTO A PUESTOS"
+    ]
+   },
+   "deadline-receipt-tender-time-lot": [
+    "23:59:00+01:00"
+   ],
+   "classification-cpv": [
+    "72267100",
+    "72261000",
+    "48000000",
+    "72267100",
+    "72261000",
+    "48000000"
+   ],
+   "buyer-name": {
+    "spa": [
+     "AGENCIA PARA LA ADMINISTRACIÓN DIGITAL DE LA COMUNIDAD DE MADRID"
+    ]
+   },
+   "publication-date": "2026-10-15+02:00",
+   "links": {
+    "xml": {
+     "MUL": "https://ted.europa.eu/en/notice/711841-2026/xml"
+    },
+    "pdf": {
+     "ENG": "https://ted.europa.eu/en/notice/711841-2026/pdf"
+    },
+    "html": {
+     "ENG": "https://ted.europa.eu/en/notice/-/detail/711841-2026"
+    }
+   },
+   "notice-title": {
+    "lav": "Spānija \u2013 Informācijas tehnoloģiju programmatūras tehniskā uzturēšana \u2013 MANTENIMIENTO DEL SOFTWARE PARA EL SOPORTE REMOTO A PUESTOS",
+    "spa": "España \u2013 Mantenimiento de software de tecnología de la información \u2013 MANTENIMIENTO DEL SOFTWARE PARA EL SOPORTE REMOTO A PUESTOS",
+    "eng": "Spain \u2013 Maintenance of information technology software \u2013 MANTENIMIENTO DEL SOFTWARE PARA EL SOPORTE REMOTO A PUESTOS"
+   },
+   "description-proc": {
+    "spa": "MANTENIMIENTO DEL SOFTWARE PARA EL SOPORTE REMOTO A PUESTOS"
+   }
+  },
+  {
+   "title-proc": {
+    "spa": "Implantación del Sistema de Administración y Gestión de títulos QR CTB en el Servicio de Metro (Líneas 1, 2 y 3)"
+   },
+   "deadline-receipt-tender-date-lot": [
+    "2026-11-16+02:00"
+   ],
+   "notice-type": "cn-standard",
+   "publication-number": "712105-2026",
+   "buyer-country": [
+    "ESP"
+   ],
+   "place-of-performance-country-lot": [
+    "ESP"
+   ],
+   "description-lot": {
+    "spa": [
+     "Implantación del Sistema de Administración y Gestión de títulos QR CTB en el Servicio de Metro (Líneas 1, 2 y 3)"
+    ]
+   },
+   "deadline-receipt-tender-time-lot": [
+    "09:00:00+02:00"
+   ],
+   "classification-cpv": [
+    "72230000",
+    "72230000"
+   ],
+   "buyer-name": {
+    "spa": [
+     "Consorcio de Transportes de Bizkaia - Consorcio de Transportes de Bizkaia"
+    ]
+   },
+   "publication-date": "2026-10-15+02:00",
+   "links": {
+    "xml": {
+     "MUL": "https://ted.europa.eu/en/notice/712105-2026/xml"
+    },
+    "pdf": {
+     "ENG": "https://ted.europa.eu/en/notice/712105-2026/pdf"
+    },
+    "html": {
+     "ENG": "https://ted.europa.eu/en/notice/-/detail/712105-2026"
+    }
+   },
+   "notice-title": {
+    "lav": "Spānija \u2013 Klienta vajadzībām pielāgotas programmatūras izstrādes pakalpojumi \u2013 Implantación del Sistema de Administración y Gestión de títulos QR CTB en el Servicio de Metro (Líneas 1, 2 y 3)",
+    "spa": "España \u2013 Servicios de desarrollo de software personalizado \u2013 Implantación del Sistema de Administración y Gestión de títulos QR CTB en el Servicio de Metro (Líneas 1, 2 y 3)",
+    "eng": "Spain \u2013 Custom software development services \u2013 Implantación del Sistema de Administración y Gestión de títulos QR CTB en el Servicio de Metro (Líneas 1, 2 y 3)"
+   },
+   "description-proc": {
+    "spa": "Implantación del Sistema de Administración y Gestión de títulos QR CTB en el Servicio de Metro (Líneas 1, 2 y 3)"
+   }
+  },
+  {
+   "title-proc": {
+    "spa": "DESARROLLO, IMPLANTACIÓN, EVOLUCIÓN Y MANTENIMIENTO DE SERVICIOS DIGITALES DESTINADOS A APOYAR LA GESTIÓN, SEGUIMIENTO Y DIFUSIÓN DE ACTUACIONES FEADER EN EL MARCO PEPAC 23-27"
+   },
+   "deadline-receipt-tender-date-lot": [
+    "2026-11-13+01:00",
+    "2026-11-13+01:00"
+   ],
+   "notice-type": "cn-standard",
+   "publication-number": "712296-2026",
+   "buyer-country": [
+    "ESP"
+   ],
+   "place-of-performance-country-lot": [
+    "ESP",
+    "ESP"
+   ],
+   "description-lot": {
+    "spa": [
+     "Realizará las labores de dirección de proyectos de los trabajos objeto del lote 2. Estas labores consisten principalmente en la coordinación de los distintos actores, seguimiento del avance, planificación de tareas y reporte de información a los responsables.",
+     "Tiene las siguientes líneas de actuación: Automatización, analítica del dato, cuadros de mandos y generación de informes; Digitalización de procedimientos y servicios; Transformación e innovación tecnológica; y Evolutivos recurrentes y mejoras en soporte a la producción."
+    ]
+   },
+   "deadline-receipt-tender-time-lot": [
+    "15:00:00+01:00",
+    "15:00:00+01:00"
+   ],
+   "classification-cpv": [
+    "72000000",
+    "72000000",
+    "72000000"
+   ],
+   "buyer-name": {
+    "spa": [
+     "CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL"
+    ]
+   },
+   "publication-date": "2026-10-15+02:00",
+   "links": {
+    "xml": {
+     "MUL": "https://ted.europa.eu/en/notice/712296-2026/xml"
+    },
+    "pdf": {
+     "ENG": "https://ted.europa.eu/en/notice/712296-2026/pdf"
+    },
+    "html": {
+     "ENG": "https://ted.europa.eu/en/notice/-/detail/712296-2026"
+    }
+   },
+   "notice-title": {
+    "lav": "Spānija \u2013 IT pakalpojumi konsultēšana, programmatūras izstrāde, internets un atbalsts \u2013 DESARROLLO, IMPLANTACIÓN, EVOLUCIÓN Y MANTENIMIENTO DE SERVICIOS DIGITALES DESTINADOS A APOYAR LA GESTIÓN, SEGUIMIENTO Y DIFUSIÓN DE ACTUACIONES FEADER EN EL MARCO PEPAC 23-27",
+    "spa": "España \u2013 Servicios TI: consultoría, desarrollo de software, Internet y apoyo \u2013 DESARROLLO, IMPLANTACIÓN, EVOLUCIÓN Y MANTENIMIENTO DE SERVICIOS DIGITALES DESTINADOS A APOYAR LA GESTIÓN, SEGUIMIENTO Y DIFUSIÓN DE ACTUACIONES FEADER EN EL MARCO PEPAC 23-27",
+    "eng": "Spain \u2013 IT services: consulting, software development, Internet and support \u2013 DESARROLLO, IMPLANTACIÓN, EVOLUCIÓN Y MANTENIMIENTO DE SERVICIOS DIGITALES DESTINADOS A APOYAR LA GESTIÓN, SEGUIMIENTO Y DIFUSIÓN DE ACTUACIONES FEADER EN EL MARCO PEPAC 23-27"
+   },
+   "description-proc": {
+    "spa": "La contratación de los servicios descritos en el presente pliego se fundamenta en la necesidad de garantizar una gestión eficaz, transparente y moderna de las actuaciones financiadas por el Fondo Europeo Agrícola de Desarrollo Rural (FEADER) en el marco del Plan Estratégico de la PAC 2023-2027 (PEPAC) de la Consejería de Agricultura, Pesca, Agua y Desarrollo Rural."
+   }
+  }
+ ],
+ "totalNoticeCount": 159,
+ "iterationNextToken": null,
+ "timedOut": false
+}
